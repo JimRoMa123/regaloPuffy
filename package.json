@@ -1,0 +1,16 @@
+{
+  "name": "regalo-puffy",
+  "version": "1.0.0",
+  "description": "Una página web mágica de Navidad para Puffy",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["christmas", "harry-potter", "gift"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
